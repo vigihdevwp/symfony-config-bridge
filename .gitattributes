@@ -1,0 +1,6 @@
+.gitignore export-ignore
+.gitattributes export-ignore
+.github export-ignore
+tests export-ignore
+storage export-ignore
+phpunit.xml export-ignore
